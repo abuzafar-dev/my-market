@@ -1,0 +1,76 @@
+Sana: 2026-12-14 08:28:23 +05
+Buyruq: python -m coverage run --source=apps manage.py test   (DJANGO_SETTINGS_MODULE=config.settings.test)
+
+Creating test database for alias 'default'...
+/home/nitrov15/PycharmProjects/templates/my-market/.venv/lib/python3.14/site-packages/django/core/handlers/base.py:63: UserWarning: No directory at: /home/nitrov15/PycharmProjects/templates/my-market/staticfiles/
+  mw_instance = middleware(adapted_handler)
+.............................................................................................................................................................................................................................................................................................................................................................................................................................................................................sssssssss.................................
+----------------------------------------------------------------------
+Ran 503 tests in 176.495s
+
+OK (skipped=9)
+Destroying test database for alias 'default'...
+Found 503 test(s).
+System check identified no issues (0 silenced).
+
+=== Qamrov (python -m coverage report) ===
+apps/debt/apps.py                                                  5      0   100%
+apps/debt/models.py                                               34      2    94%
+apps/debt/serializers.py                                          31      0   100%
+apps/debt/services.py                                             27      0   100%
+apps/debt/urls.py                                                  6      0   100%
+apps/debt/views.py                                                47      0   100%
+apps/notifications/__init__.py                                     0      0   100%
+apps/notifications/admin.py                                       30      0   100%
+apps/notifications/apps.py                                         7      0   100%
+apps/notifications/bot.py                                        119     10    92%
+apps/notifications/channels/__init__.py                            5      0   100%
+apps/notifications/channels/base.py                               44      2    95%
+apps/notifications/channels/whatsapp.py                          161      2    99%
+apps/notifications/checks.py                                      11      0   100%
+apps/notifications/management/__init__.py                          0      0   100%
+apps/notifications/management/commands/__init__.py                 0      0   100%
+apps/notifications/management/commands/whatsapp_stats.py          12     12     0%
+apps/notifications/management/commands/whatsapp_templates.py      10      0   100%
+apps/notifications/models.py                                     134      6    96%
+apps/notifications/phone.py                                       16      1    94%
+apps/notifications/serializers.py                                 23      0   100%
+apps/notifications/services.py                                   436     14    97%
+apps/notifications/signals.py                                     24      0   100%
+apps/notifications/tasks.py                                       20      5    75%
+apps/notifications/templates.py                                   53      1    98%
+apps/notifications/urls.py                                         3      0   100%
+apps/notifications/views.py                                      177     10    94%
+apps/reports/__init__.py                                           0      0   100%
+apps/reports/apps.py                                               5      0   100%
+apps/reports/exports.py                                          151      4    97%
+apps/reports/models.py                                            32      1    97%
+apps/reports/serializers.py                                       12      0   100%
+apps/reports/services.py                                          74      0   100%
+apps/reports/tasks.py                                             66      2    97%
+apps/reports/urls.py                                               3      0   100%
+apps/reports/views.py                                            122      3    98%
+apps/sales/__init__.py                                             0      0   100%
+apps/sales/admin.py                                               17      2    88%
+apps/sales/apps.py                                                 5      0   100%
+apps/sales/models.py                                              41      2    95%
+apps/sales/serializers.py                                         42      0   100%
+apps/sales/services.py                                            83      0   100%
+apps/sales/urls.py                                                 6      0   100%
+apps/sales/views.py                                               69      0   100%
+apps/shops/__init__.py                                             0      0   100%
+apps/shops/admin.py                                               34      0   100%
+apps/shops/apps.py                                                 5      0   100%
+apps/shops/management/__init__.py                                  0      0   100%
+apps/shops/management/commands/__init__.py                         0      0   100%
+apps/shops/management/commands/add_user.py                        34      0   100%
+apps/shops/management/commands/create_shop.py                     48      0   100%
+apps/shops/management/commands/ensure_admin.py                    41      0   100%
+apps/shops/management/commands/seed_demo.py                      146      0   100%
+apps/shops/models.py                                              65     12    82%
+apps/shops/security.py                                            35      3    91%
+apps/shops/serializers.py                                         38      1    97%
+apps/shops/urls.py                                                 3      0   100%
+apps/shops/views.py                                               79      4    95%
+----------------------------------------------------------------------------------
+TOTAL                                                           3402    195    94%

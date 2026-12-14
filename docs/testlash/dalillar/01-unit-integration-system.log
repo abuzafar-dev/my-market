@@ -1,0 +1,113 @@
+Sana: 2026-12-14 08:27:59 +05
+Buyruq: DJANGO_SETTINGS_MODULE=config.settings.test python manage.py test apps.shops.test_seed_demo_unit apps.shops.test_seed_demo_integration apps.shops.test_seed_demo_system -v 2
+
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 45 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: corsheaders, django_extensions, drf_spectacular, messages, rest_framework, staticfiles
+  Apply all migrations: admin, auth, catalog, contenttypes, debt, notifications, reports, sales, sessions, shops, token_blacklist
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying shops.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying catalog.0001_initial... OK
+  Applying catalog.0002_initial... OK
+  Applying catalog.0003_alter_batch_produced_at_alter_batch_received_at... OK
+  Applying catalog.0004_product_image... OK
+  Applying catalog.0005_alter_batch_cost_price_alter_batch_qty_initial_and_more... OK
+  Applying catalog.0006_product_markup_amount... OK
+  Applying debt.0001_initial... OK
+  Applying sales.0001_initial... OK
+  Applying debt.0002_initial... OK
+  Applying debt.0003_alter_customer_phone... OK
+  Applying debt.0004_debtentry_due_date... OK
+  Applying notifications.0001_initial... OK
+  Applying notifications.0002_outboundmessage_unknown_status... OK
+  Applying notifications.0003_overdue_repeat_days... OK
+  Applying reports.0001_initial... OK
+  Applying sales.0002_initial... OK
+  Applying sessions.0001_initial... OK
+  Applying token_blacklist.0001_initial... OK
+  Applying token_blacklist.0002_outstandingtoken_jti_hex... OK
+  Applying token_blacklist.0003_auto_20171017_2007... OK
+  Applying token_blacklist.0004_auto_20171017_2013... OK
+  Applying token_blacklist.0005_remove_outstandingtoken_jti... OK
+  Applying token_blacklist.0006_auto_20171017_2113... OK
+  Applying token_blacklist.0007_auto_20171017_2214... OK
+  Applying token_blacklist.0008_migrate_to_bigautofield... OK
+  Applying token_blacklist.0010_fix_migrate_to_bigautofield... OK
+  Applying token_blacklist.0011_linearizes_history... OK
+  Applying token_blacklist.0012_alter_outstandingtoken_user... OK
+  Applying token_blacklist.0013_alter_blacklistedtoken_options_and_more...test_both_staff_members_sell (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_both_staff_members_sell) ... ok
+test_cash_is_the_most_common_payment (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_cash_is_the_most_common_payment) ... ok
+test_customers_are_created_in_the_shop (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_customers_are_created_in_the_shop) ... ok
+test_deliveries_are_dated_in_the_past (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_deliveries_are_dated_in_the_past) ... ok
+test_every_debt_sale_has_one_ledger_entry_with_a_due_date (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_every_debt_sale_has_one_ledger_entry_with_a_due_date) ... ok
+test_every_product_was_delivered_twice_with_a_profit_margin (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_every_product_was_delivered_twice_with_a_profit_margin) ... ok
+test_only_perishables_have_expiry_dates (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_only_perishables_have_expiry_dates) ... ok
+test_owner_and_seller_have_the_published_credentials (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_owner_and_seller_have_the_published_credentials) ... ok
+test_payments_never_exceed_what_was_owed (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_payments_never_exceed_what_was_owed) ... ok
+test_products_get_categories_photos_and_barcodes (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_products_get_categories_photos_and_barcodes) ... ok
+test_sale_totals_match_their_lines (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_sale_totals_match_their_lines) ... ok
+test_sales_are_spread_over_the_month_inside_opening_hours (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_sales_are_spread_over_the_month_inside_opening_hours) ... ok
+test_second_run_changes_nothing (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_second_run_changes_nothing) ... ok
+test_some_products_end_the_month_low_on_stock (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_some_products_end_the_month_low_on_stock) ... ok
+test_stock_left_equals_delivered_minus_sold (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_stock_left_equals_delivered_minus_sold) ... ok
+test_summary_is_printed (apps.shops.test_seed_demo_integration.SeedDemoIntegrationTests.test_summary_is_printed) ... ok
+test_a_wrong_password_is_refused (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_a_wrong_password_is_refused) ... /home/nitrov15/PycharmProjects/templates/my-market/.venv/lib/python3.14/site-packages/django/core/handlers/base.py:63: UserWarning: No directory at: /home/nitrov15/PycharmProjects/templates/my-market/staticfiles/
+  mw_instance = middleware(adapted_handler)
+ok
+test_categories_are_listed (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_categories_are_listed) ... ok
+test_dashboard_has_debt_and_warnings_to_show (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_dashboard_has_debt_and_warnings_to_show) ... ok
+test_debt_book_lists_the_customers (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_debt_book_lists_the_customers) ... ok
+test_low_stock_list_can_be_exported (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_low_stock_list_can_be_exported) ... ok
+test_monthly_report_is_filled_in (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_monthly_report_is_filled_in) ... ok
+test_owner_and_seller_can_log_in_with_the_published_password (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_owner_and_seller_can_log_in_with_the_published_password) ... ok
+test_product_list_shows_one_hundred_products_with_photos_and_stock (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_product_list_shows_one_hundred_products_with_photos_and_stock) ... ok
+test_sales_history_is_listed (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_sales_history_is_listed) ... ok
+test_seller_can_ring_up_a_sale_on_the_demo_stock (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_seller_can_ring_up_a_sale_on_the_demo_stock) ... ok
+test_seller_sees_products_but_not_the_reports (apps.shops.test_seed_demo_system.DemoShopSystemTests.test_seller_sees_products_but_not_the_reports) ... ok
+test_barcodes_and_names_are_unique (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_barcodes_and_names_are_unique) ... ok
+test_every_entry_has_the_fields_the_command_reads (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_every_entry_has_the_fields_the_command_reads) ... ok
+test_every_image_exists_and_is_a_jpeg (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_every_image_exists_and_is_a_jpeg) ... ok
+test_every_source_is_credited_in_attribution (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_every_source_is_credited_in_attribution) ... ok
+test_no_unused_images_are_shipped (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_no_unused_images_are_shipped) ... ok
+test_packaged_goods_have_a_barcode_and_weighed_goods_do_not (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_packaged_goods_have_a_barcode_and_weighed_goods_do_not) ... ok
+test_perishable_categories_exist_in_the_catalogue (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_perishable_categories_exist_in_the_catalogue) ... ok
+test_prices_are_positive_whole_sums (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_prices_are_positive_whole_sums) ... ok
+test_there_are_exactly_one_hundred_products (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_there_are_exactly_one_hundred_products) ... ok
+test_units_are_real_product_units (apps.shops.test_seed_demo_unit.CatalogueFileTests.test_units_are_real_product_units) ... ok
+test_cost_is_about_eighty_percent_rounded_down_to_hundreds (apps.shops.test_seed_demo_unit.CostTests.test_cost_is_about_eighty_percent_rounded_down_to_hundreds) ... ok
+test_cost_is_always_a_whole_hundred_and_below_the_price (apps.shops.test_seed_demo_unit.CostTests.test_cost_is_always_a_whole_hundred_and_below_the_price) ... ok
+test_cost_never_drops_below_one_hundred (apps.shops.test_seed_demo_unit.CostTests.test_cost_never_drops_below_one_hundred) ... ok
+test_photo_is_copied_into_media_once (apps.shops.test_seed_demo_unit.ImageCopyTests.test_photo_is_copied_into_media_once) ... ok
+test_aware_is_in_shop_time (apps.shops.test_seed_demo_unit.TimeHelperTests.test_aware_is_in_shop_time) ... ok
+test_evenings_are_busier_than_mornings (apps.shops.test_seed_demo_unit.TimeHelperTests.test_evenings_are_busier_than_mornings) ... ok
+test_opening_hours_moment_stays_within_opening_hours (apps.shops.test_seed_demo_unit.TimeHelperTests.test_opening_hours_moment_stays_within_opening_hours) ... ok
+test_same_seed_gives_the_same_moments (apps.shops.test_seed_demo_unit.TimeHelperTests.test_same_seed_gives_the_same_moments) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 9.445s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).

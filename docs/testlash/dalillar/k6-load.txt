@@ -1,0 +1,36 @@
+  █ THRESHOLDS 
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+    http_req_duration
+    ✓ 'p(95)<800' p(95)=90.17ms
+      {name:sale}
+      ✓ 'p(95)<1500' p(95)=102.34ms
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+  █ TOTAL RESULTS 
+    checks_total.......: 29333   97.522586/s
+    checks_succeeded...: 100.00% 29333 out of 29333
+    checks_failed......: 0.00%   0 out of 29333
+    ✓ login 200
+    ✓ restock 201
+    ✓ products 200
+    ✓ search 200
+    ✓ dashboard 200
+    ✓ sale 201
+    CUSTOM
+    sale_duration..................: avg=49.17ms min=16.62ms med=40.65ms max=271.79ms p(90)=81.66ms p(95)=102.34ms
+    sales_made.....................: 7313   24.313322/s
+    HTTP
+    http_req_duration..............: avg=37.96ms min=7.19ms  med=29.23ms max=456.53ms p(90)=69.77ms p(95)=90.17ms 
+      { expected_response:true }...: avg=37.96ms min=7.19ms  med=29.23ms max=456.53ms p(90)=69.77ms p(95)=90.17ms 
+      { name:sale }................: avg=49.17ms min=16.62ms med=40.65ms max=271.79ms p(90)=81.66ms p(95)=102.34ms
+    http_req_failed................: 0.00%  0 out of 29334
+    http_reqs......................: 29334  97.525911/s
+    EXECUTION
+    iteration_duration.............: avg=1.65s   min=1.08s   med=1.65s   max=2.59s    p(90)=2.04s   p(95)=2.1s    
+    iterations.....................: 7313   24.313322/s
+    vus............................: 3      min=1          max=50
+    vus_max........................: 50     min=50         max=50
+    NETWORK
+    data_received..................: 116 MB 387 kB/s
+    data_sent......................: 14 MB  47 kB/s
