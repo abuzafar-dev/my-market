@@ -27,3 +27,11 @@ skills-lock.json
 /backups/
 
 .venv-ci/
+
+# Performance-test artefacts (loadtest/)
+.perf-media/
+loadtest/results/
+loadtest/jmeter.log
+.coverage
+# Test evidence logs are part of the docs
+!docs/testlash/dalillar/*.log

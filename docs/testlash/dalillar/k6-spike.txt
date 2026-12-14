@@ -1,0 +1,32 @@
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+  █ TOTAL RESULTS 
+    checks_total.......: 9135    50.365953/s
+    checks_succeeded...: 100.00% 9135 out of 9135
+    checks_failed......: 0.00%   0 out of 9135
+    ✓ login 200
+    ✓ restock 201
+    ✓ products 200
+    ✓ search 200
+    ✓ dashboard 200
+    ✓ sale 201
+    CUSTOM
+    sale_duration..................: avg=1.57s  min=19.26ms med=1.89s max=18.62s p(90)=2.44s  p(95)=2.6s  
+    sales_made.....................: 2201   12.135245/s
+    HTTP
+    http_req_duration..............: avg=2.15s  min=8.21ms  med=1.87s max=19.24s p(90)=2.53s  p(95)=8.09s 
+      { expected_response:true }...: avg=2.15s  min=8.21ms  med=1.87s max=19.24s p(90)=2.53s  p(95)=8.09s 
+      { name:sale }................: avg=1.57s  min=19.26ms med=1.89s max=18.62s p(90)=2.44s  p(95)=2.6s  
+    http_req_failed................: 0.00%  0 out of 9136
+    http_reqs......................: 9136   50.371467/s
+    EXECUTION
+    iteration_duration.............: avg=10.44s min=1.08s   med=8.83s max=34.38s p(90)=31.17s p(95)=33.03s
+    iterations.....................: 2201   12.135245/s
+    vus............................: 1      min=1         max=300
+    vus_max........................: 300    min=300       max=300
+    NETWORK
+    data_received..................: 35 MB  195 kB/s
+    data_sent......................: 4.3 MB 24 kB/s
+running (3m01.4s), 000/300 VUs, 2201 complete and 0 interrupted iterations
+default ✓ [ 100% ] 000/300 VUs  3m0s
+time="2026-12-07T09:05:50+05:00" level=error msg="thresholds on metrics 'http_req_duration, http_req_duration{name:sale}' have been crossed"

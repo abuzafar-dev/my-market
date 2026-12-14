@@ -1,0 +1,19 @@
+JMeter statistics (Total):
+  sampleCount: 2318
+  errorCount: 0
+  errorPct: 0.0
+  meanResTime: 30.70189818809309
+  pct1ResTime: 42.0
+  pct2ResTime: 48.0
+  pct3ResTime: 286.80999999999995
+  throughput: 30.33554939014814
+
+Har bir so'rov:
+  search                 n=548   xato=0.00% o'rtacha=17.3ms p95=24.0ms
+  sale                   n=521   xato=0.00% o'rtacha=28.5ms p95=38.0ms
+  restock                n=100   xato=0.00% o'rtacha=10.0ms p95=14.0ms
+  list all products      n=1     xato=0.00% o'rtacha=24.0ms p95=24.0ms
+  login                  n=50    xato=0.00% o'rtacha=290.6ms p95=358.3ms
+  owner login            n=1     xato=0.00% o'rtacha=279.0ms p95=279.0ms
+  dashboard              n=536   xato=0.00% o'rtacha=39.3ms p95=53.0ms
+  products               n=561   xato=0.00% o'rtacha=17.6ms p95=25.0ms
